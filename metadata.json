@@ -1,0 +1,6 @@
+{
+  "name": "LinguaTag",
+  "description": "On-device machine learning music language classifier and recursive ID3 tagger for macOS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
